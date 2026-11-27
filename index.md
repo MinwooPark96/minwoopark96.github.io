@@ -40,7 +40,7 @@ Technical Report, 2026 - [[paper](https://arxiv.org/pdf/2611.14066)]
 Uncertainty in Artificial Intelligence (UAI), 2026 - [[paper](https://openreview.net/forum?id=3CN07lBQrD)][[poster](https://minwoopark96.github.io/paper/scb_tr_poster.pdf)]
 
 3. Breaking Bad: Component-Wise Parent Deletion for Score-Based Causal Discovery <br/>
-**Min Woo Park**\*, Taehui Yun\*, Youngin Jang, Yoonseok Yeom, Jonghwan Kim, [LG AI Research](https://www.lgresearch.ai/), and Sanghack Lee† <br/>
+**Min Woo Park**\*, Taehui Yun\*, Youngin Jang, Yoonseok Yeom, Jonghwan Kim, Jiyeon Kang, Songseong Kim, Hyemin Jung, Sangmin Lee, Jongseong Jang†, and Sanghack Lee† <br/>
 Uncertainty in Artificial Intelligence (UAI), 2026 - [[paper](https://openreview.net/forum?id=oxdOxCxgCu)][[poster](https://minwoopark96.github.io/paper/breaking_bad_poster.pdf)]
 
 4. Canonical Domain Reduction for Partial Counterfactual Identification <br/>
