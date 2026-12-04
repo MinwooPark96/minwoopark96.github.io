@@ -5,7 +5,7 @@ title: "Min Woo's Homepage"
 
 ## About Me
 
-I successfully defended my **Ph.D. dissertation** in Data Science at [Seoul National University](https://www.snu.ac.kr/), where I was advised by [Sanghack Lee](https://www.sanghacklee.me/). I earned my Bachelor's degree, with a double major in Applied Statistics and Mathematics, from [Sejong University](http://sejong.ac.kr/) under the supervision of [Ji Eun Lee](https://sites.google.com/view/math-jieunlee7/ji-eun-lees-home) and [Jin Hee Yoon](https://sites.google.com/view/isdslab/home). I also worked as an AI Research Engineer Intern at [Furiosa AI](https://furiosa.ai/). Starting in March 2027, I will join [Samsung Research](https://research.samsung.com/).
+I successfully defended my **Ph.D.** dissertation in Data Science at [Seoul National University](https://www.snu.ac.kr/), where I was advised by [Sanghack Lee](https://www.sanghacklee.me/). I earned my Bachelor's degree, with a double major in Applied Statistics and Mathematics, from [Sejong University](http://sejong.ac.kr/) under the supervision of [Ji Eun Lee](https://sites.google.com/view/math-jieunlee7/ji-eun-lees-home) and [Jin Hee Yoon](https://sites.google.com/view/isdslab/home). I also worked as an AI Research Engineer Intern at [Furiosa AI](https://furiosa.ai/). Starting in March 2027, I will join [Samsung Research](https://research.samsung.com/).
 
 
 ## News
