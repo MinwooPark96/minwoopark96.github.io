@@ -5,13 +5,14 @@ title: "Min Woo's Homepage"
 
 ## About Me
 
-I am a **Ph.D. candidate** in Data Science at [Seoul National University](https://www.snu.ac.kr/), advised by [Sanghack Lee](https://www.sanghacklee.me/). I earned my Bachelor's degree, with a double major in Applied Statistics and Mathematics, from [Sejong University](http://sejong.ac.kr/) under the supervision of [Ji Eun Lee](https://sites.google.com/view/math-jieunlee7/ji-eun-lees-home) and [Jin Hee Yoon](https://sites.google.com/view/isdslab/home). I also worked as an AI Research Engineer Intern at [Furiosa AI](https://furiosa.ai/). Starting in March 2027, I will join [Samsung Research](https://research.samsung.com/).
+I successfully defended my **Ph.D. dissertation** in Data Science at [Seoul National University](https://www.snu.ac.kr/), where I was advised by [Sanghack Lee](https://www.sanghacklee.me/). I earned my Bachelor's degree, with a double major in Applied Statistics and Mathematics, from [Sejong University](http://sejong.ac.kr/) under the supervision of [Ji Eun Lee](https://sites.google.com/view/math-jieunlee7/ji-eun-lees-home) and [Jin Hee Yoon](https://sites.google.com/view/isdslab/home). I also worked as an AI Research Engineer Intern at [Furiosa AI](https://furiosa.ai/). Starting in March 2027, I will join [Samsung Research](https://research.samsung.com/).
 
 
 ## News
 
 <div class="news-scroll">
-  <div class="news-item"><img src="{{ '/assets/new.gif' | relative_url }}" alt="New!" class="news-new-icon"> Sep 2026: I was awarded the <strong>NRF Ph.D. Fellowship</strong>.</div>
+  <div class="news-item"><img src="{{ '/assets/new.gif' | relative_url }}" alt="New!" class="news-new-icon"> Dec 2026: I successfully defended my <strong>Ph.D. dissertation</strong>!</div>
+  <div class="news-item">Sep 2026: I was awarded the <strong>NRF Ph.D. Fellowship</strong>.</div>
   <div class="news-item">Jun 2026: Three papers are accepted at <strong>UAI 2026</strong>!</div>
   <div class="news-item">Jan 2026: One paper is accepted at <strong>ICLR 2026</strong>!</div>
   <div class="news-item">Nov 2025: A preprint for our paper on transportability for structural causal bandits is released!</div>
@@ -22,7 +23,7 @@ I am a **Ph.D. candidate** in Data Science at [Seoul National University](https:
 ## Education
 
 **Seoul National University**, Seoul (Sep. 2022 - Feb. 2027)<br/>
-**Ph.D.** (candidate) in Data Science, Advisor: Prof. [Sanghack Lee](https://www.sanghacklee.me/)
+**Ph.D.** in Data Science, Advisor: Prof. [Sanghack Lee](https://www.sanghacklee.me/)
 
 **Sejong University**, Seoul (Mar. 2016  - Aug. 2022) <br/> 
 **B.S.** in Applied Statistics and Mathematics (Double Major), *Cum Laude*, Advisors: Prof. [Ji Eun Lee](https://sites.google.com/view/math-jieunlee7/ji-eun-lees-home) and [Jin Hee Yoon](https://sites.google.com/view/isdslab/home) <br/>
