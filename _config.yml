@@ -4,8 +4,8 @@ baseurl: ""
 author: Min Woo Park
 email: alsdn0110@snu.ac.kr
 description: >-
-  Min Woo Park is a Ph.D. candidate in Data Science at Seoul National
-  University, researching causal inference and causal decision-making.
+  Min Woo Park holds a Ph.D. in Data Science from Seoul National
+  University and researches causal inference and causal decision-making.
 show_excerpts: true # set to true to show excerpts on the homepage
 
 # Minima date format
@@ -14,7 +14,7 @@ sass:
   sass_dir: _sass
 plainwhite:
   name: Min Woo Park
-  tagline: Ph.D. Candidate
+  tagline: Ph.D.
   date_format: "%b %-d, %Y"
   sitemap: true # set to true to generate sitemap.xml content
   search: true # set to true to enable searchbar
