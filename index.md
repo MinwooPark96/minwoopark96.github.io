@@ -38,7 +38,8 @@ Preprint, 2026
 
 1. Generalizing Causal Decision-Making: Markov Equivalence, Transportability and Counterfactuals<br/>
 **Min Woo Park**, and Sanghack Lee† <br/>
-Technical Report, 2026 - [[paper](https://arxiv.org/pdf/2611.14066)]
+Technical Report, 2026 - [[paper](https://arxiv.org/abs/2611.14066)]
+<br/> <small>(Ph.D. Dissertation, Seoul National University)</small> 
 
 1. On Transportability for Structural Causal Bandits <br/>
 **Min Woo Park**, and Sanghack Lee† <br/>
@@ -71,7 +72,6 @@ Neural Information Processing Systems (NeurIPS), 2025 - [[paper](https://openrev
 1. Convergence of the iterated mean transforms of a 2 by 2 matrix <br/>
 Ji Eun Lee\*†, and **Min Woo Park**\* <br/>
 Under review
-{: reversed="reversed"}
 
 [[Google Scholar](https://scholar.google.com/citations?user=sBHEbVQAAAAJ&hl=ko)] [[OpenReview](https://openreview.net/profile?id=~Min_Woo_Park1)][[Curriculum Vitae](https://minwoopark96.github.io/mycv/cv_new.pdf)]
 
