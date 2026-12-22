@@ -95,8 +95,8 @@ Under review
 &ensp; &ensp; The Journal of Artificial Intelligence (AIJ)
 
 ▫ Conference reviewer: <br/>
-&ensp; **2027.** ICLR, ICML <br/>
-&ensp; **2026.** ICLR, ICML, NeurIPS, UAI  <br/>
+&ensp; **2027.** ICLR, ICML, UAI <br/>
+&ensp; **2026.** ICLR, ICML, UAI, NeurIPS  <br/>
 &ensp; **2025.** ICML 
 
 ▫ Reviewed AI/ML lecture video content from LG AI Research for [LG Aimers](https://www.lgaimers.ai/) (Summer, Winter **2025**, Summer **2026**)
