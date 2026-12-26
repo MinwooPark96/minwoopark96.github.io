@@ -34,7 +34,7 @@ I successfully defended my **Ph.D.** dissertation in Data Science at [Seoul Nati
 
 1. Counterfactual Identification under Markov Equivalence<br/>
 **Min Woo Park**, and Sanghack Lee† <br/>
-Preprint, 2026
+Preprint, 2026 - [[paper](https://arxiv.org/abs/2612.36892)]
 
 1. Generalizing Causal Decision-Making: Markov Equivalence, Transportability and Counterfactuals<br/>
 **Min Woo Park**, and Sanghack Lee† <br/>
@@ -98,5 +98,8 @@ Under review
 &ensp; **2027.** ICLR, ICML, UAI <br/>
 &ensp; **2026.** ICLR, ICML, UAI, NeurIPS  <br/>
 &ensp; **2025.** ICML 
+
+▫ Workshop reviewer: <br/>
+&ensp; ICLR 2027 Workshop on Reinforcement Learning Environments and Graders for Long-Horizon Tasks (RLE) 
 
 ▫ Reviewed AI/ML lecture video content from LG AI Research for [LG Aimers](https://www.lgaimers.ai/) (Summer, Winter **2025**, Summer **2026**)
